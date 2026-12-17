@@ -31,7 +31,7 @@
 ## 🕹️ TECH ARCADE
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,gdscript,git,github,godot,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,git,github,godot,vscode&theme=dark" />
 </p>
 
 ---
@@ -63,7 +63,9 @@
   <a href="https://github.com/huzaifa31082017">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=00F5D4" />
   </a>
-  <!-- Add your LinkedIn and other social links here -->
+  <a href="https://www.linkedin.com/in/huzaifa-khan-401a233b3?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+    <img src="https://img.shields.io/badge/LinkedIn-100000?style=for-the-badge&logo=linkedin&logoColor=00F5D4" />
+  </a>
 </p>
 
 ---
