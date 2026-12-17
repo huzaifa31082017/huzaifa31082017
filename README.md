@@ -31,7 +31,7 @@
 ## 🕹️ TECH ARCADE
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,git,github,godot,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,gdscript,git,github,godot,vscode&theme=dark" />
 </p>
 
 ---
