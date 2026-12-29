@@ -36,29 +36,19 @@
 
 ---
 
-
-
-
-
-
 ## 📊 PLAYER STATISTICS
 
-<table>
-<tr>
-<td>
-<img src="https://github-stats-extended.vercel.app/api?username=huzaifa31082017&show_icons=true&theme=tokyonight&hide_border=true&title_color=00F5D4&icon_color=8A2BE2" height="165" />
-</td>
-<td>
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=huzaifa31082017&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</td>
-</tr>
-<tr>
-<td>
-<img src="https://streak-stats.demolab.com?user=huzaifa31082017&theme=tokyonight&hide_border=true&ring=00F5D4&fire=8A2BE2" />
-</td>
-<td></td>
-</tr>
-</table>
+<p align="center">
+  <img width="48%" height="165"
+  src="https://github-readme-stats.vercel.app/api?username=huzaifa31082017&show_icons=true&theme=tokyonight&hide_border=true&title_color=00F5D4&icon_color=8A2BE2" />
+  <img width="48%" height="165"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=huzaifa31082017&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="70%"
+  src="https://streak-stats.demolab.com?user=huzaifa31082017&theme=tokyonight&hide_border=true&ring=00F5D4&fire=8A2BE2" />
+</p>
 
 
 
