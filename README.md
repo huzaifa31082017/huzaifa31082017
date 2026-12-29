@@ -39,23 +39,17 @@
 
 
 
+
 ## 📊 PLAYER STATISTICS
 
-<p align="center">
-  <img height="165"
-    src="https://github-stats-extended.vercel.app/api?username=huzaifa31082017&show_icons=true&theme=tokyonight&hide_border=true&title_color=00F5D4&icon_color=8A2BE2"
-    alt="GitHub Stats" />
+<div align="left">
+  <img height="165" width="49%" src="https://github-readme-stats.vercel.app/api?username=huzaifa31082017&show_icons=true&theme=tokyonight&hide_border=true&title_color=00F5D4&icon_color=8A2BE2" />
+  <img height="165" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huzaifa31082017&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
 
-  <img height="165"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=huzaifa31082017&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=huzaifa31082017&theme=tokyonight&hide_border=true&ring=00F5D4&fire=8A2BE2"
-    alt="GitHub Streak" />
-</p>
+<div align="left">
+  <img width="49%" src="https://streak-stats.demolab.com?user=huzaifa31082017&theme=tokyonight&hide_border=true&ring=00F5D4&fire=8A2BE2" />
+</div>
 
 
 ---
